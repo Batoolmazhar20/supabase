@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Login & Signup Form</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="tabs">
+        <button class="active" onclick="showForm('login')">Login</button>
+        <button onclick="showForm('signup')">Sign Up</button>
+    </div>
+
+    
+    <div id="login" class="form active">
+        <h2>Login</h2>
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button class="btn">Login</button>
+    </div>
+
+    
+    <div id="signup" class="form">
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button class="btn">Create Account</button>
+    </div>
+</div>
+</body>
+<script src="app.js"></script>
+</html>
